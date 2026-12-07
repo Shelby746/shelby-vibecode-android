@@ -1,6 +1,5 @@
 <p align="center">
-  <img src="docs/screenshots/home.png" alt="Shelby Vibecode: home composer, model pill and the four-door dock" width="330" />
-  <img src="docs/screenshots/chat.png" alt="Shelby Vibecode: agent conversation, tool output and model picker" width="330" />
+  <img src="docs/screenshots/shelby-vibecode.png" alt="Shelby Vibecode 1.6: home composer on the left, About screen on the right" width="720" />
 </p>
 
 <h1 align="center">Shelby Vibecode — Android</h1>
@@ -43,7 +42,7 @@ larger screen and keyboard are wanted.
 > **Source gate.** The full source is not published yet. It unlocks for everyone
 > when the community reaches **800 members** on
 > [Telegram](https://t.me/flashzingtoolx). Until then this repository carries the
-> signed APK, two screenshots and the documentation only.
+> signed APK, a screenshot and the documentation only.
 
 ## Features
 
@@ -153,8 +152,7 @@ The phone and the computer must be on the same network. Stop with `Ctrl+C`.
 | --- | --- |
 | `README.md` | This document |
 | `LICENSE` | MIT license |
-| `docs/screenshots/home.png` | Home composer, model pill and dock |
-| `docs/screenshots/chat.png` | Agent conversation with tool output |
+| `docs/screenshots/shelby-vibecode.png` | Home composer and About screen, side by side |
 | `connect-qr.sh` | Desktop helper for QR pairing |
 
 This repository distributes the signed APK and its documentation. It does not
