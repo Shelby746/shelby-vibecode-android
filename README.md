@@ -7,15 +7,8 @@ Shelby Vibecode is an Android AI coding agent that runs a complete coding enviro
 Developed by **Shelby**.
 
 <p align="center">
-  <img src="docs/screenshots/home.png" width="19%" alt="Home">
-  <img src="docs/screenshots/chat.png" width="19%" alt="Chat">
-  <img src="docs/screenshots/settings.png" width="19%" alt="Settings">
-  <img src="docs/screenshots/tips.png" width="19%" alt="Tips">
-  <img src="docs/screenshots/browser.png" width="19%" alt="Browser">
-</p>
-<p align="center">
-  <img src="docs/screenshots/theme.png" width="19%" alt="Themes">
-  <img src="docs/screenshots/about.png" width="19%" alt="About">
+  <img src="docs/screenshots/home.png" width="44%" alt="Home">
+  <img src="docs/screenshots/chat.png" width="44%" alt="Chat">
 </p>
 
 | | |
