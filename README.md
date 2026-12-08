@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="docs/screenshots/shelby-vibecode.png" alt="Shelby Vibecode 1.6: home composer on the left, About screen on the right" width="720" />
+  <img src="docs/screenshots/shelby-vibecode-2.6.png" alt="Shelby Vibecode 2.6: home composer on the left, About screen on the right" width="720" />
 </p>
 
-<h1 align="center">Shelby Vibecode — Android</h1>
+<h1 align="center">Shelby Vibecode - Android</h1>
 
 <p align="center">
   An AI coding agent that runs a complete Linux coding environment on the phone itself.<br />
@@ -12,17 +12,18 @@
 <p align="center">
   <img src="https://img.shields.io/badge/platform-Android%208.0%2B-3DDC84?style=flat-square" alt="Android 8.0+" />
   <img src="https://img.shields.io/badge/arch-arm64-555?style=flat-square" alt="arm64" />
-  <img src="https://img.shields.io/badge/version-1.6%20build%20103-0A84FF?style=flat-square" alt="Version 1.6 build 103" />
+  <img src="https://img.shields.io/badge/version-2.6%20build%20260-0A84FF?style=flat-square" alt="Version 2.6 build 260" />
   <img src="https://img.shields.io/badge/license-MIT-2ea44f?style=flat-square" alt="MIT license" />
 </p>
 
 <p align="center">
-  <a href="../../releases">Releases</a> &nbsp;·&nbsp;
-  <a href="#features">Features</a> &nbsp;·&nbsp;
-  <a href="#download">Download</a> &nbsp;·&nbsp;
-  <a href="#install">Install</a> &nbsp;·&nbsp;
-  <a href="#requirements">Requirements</a> &nbsp;·&nbsp;
-  <a href="#community">Community</a> &nbsp;·&nbsp;
+  <a href="../../releases">Releases</a> &nbsp;&bull;&nbsp;
+  <a href="#whats-new-in-26">What's new</a> &nbsp;&bull;&nbsp;
+  <a href="#features">Features</a> &nbsp;&bull;&nbsp;
+  <a href="#download">Download</a> &nbsp;&bull;&nbsp;
+  <a href="#install">Install</a> &nbsp;&bull;&nbsp;
+  <a href="#requirements">Requirements</a> &nbsp;&bull;&nbsp;
+  <a href="#community">Community</a> &nbsp;&bull;&nbsp;
   <a href="#faq">FAQ</a>
 </p>
 
@@ -44,6 +45,44 @@ larger screen and keyboard are wanted.
 > [Telegram](https://t.me/flashzingtoolx). Until then this repository carries the
 > signed APK, a screenshot and the documentation only.
 
+## What's new in 2.6
+
+**The model list stops at the sheet edge.**
+**More models** now opens in a fully expanded sheet, the list takes every remaining
+pixel and ends exactly on the sheet edge. No half-cut row, no black band under the
+list, nothing left on screen until Back. Rows no longer draw under the system
+navigation bar: the sheet pads the bar and the keyboard itself.
+
+**Every page follows one spacing rhythm.**
+Settings is the reference: uppercase section labels 6 dp under the top bar, one
+glass group per section, uniform 58 dp rows, consistent bottom clearance.
+Connectors, Providers, Recents, Code, Projects, Tips, Scheduled and Artifacts were
+rebuilt on it.
+
+**Top bar, centred.**
+History · **Shelby Vibecode V2.6** · search · Reset IP · browser · Settings as one
+centred cluster. No dead band after the wordmark, nothing clips at 360 dp.
+
+**Reset IP Limit, rebuilt.**
+Shield Tunnel, Proxy and Local lanes with their exact status lines, Reset Count,
+Reset Connected, auto refresh from 1 to 1440 minutes plus 15 / 30 / 60 presets,
+direct proxy and IPv6 route. No rotation history - the panel shows the address in
+use right now.
+
+**Smaller changes**
+- Prompt library removed everywhere.
+- Agent picker removed: Mode is Plan or Build only.
+- Permissions: **Allow all tools** sticks after reopening the screen.
+- Notification shade cards rebuilt: dark card with accent rule, live step, session
+  and progress; a check card and a tone when a run finishes.
+- Four new wallpapers and a grid picker; the wallpaper applies without leaving
+  Settings.
+- 53 bundled skills in glass cards.
+- 40 interface languages, including right-to-left Arabic and Urdu.
+- Guard popup, final-only answers, token bar in Settings only, liquid glass toggle,
+  six themes.
+- Update check: once a day, app-only, from this repository's releases.
+
 ## Features
 
 | Area | What it does |
@@ -57,7 +96,8 @@ larger screen and keyboard are wanted.
 | **Search** | Home search filters sessions, messages and memory. Settings search filters the settings page itself. |
 | **Browser** | Links open in an in-app browser with history, find-in-page, reload and a deep-search action. Minimize keeps the page and scroll position alive. |
 | **Phone tools** | Optional bridge for notifications, reminders, clipboard, camera, file save and share. Every tool can be switched off. |
-| **Themes** | True black — AMOLED, light mode, and mid blue glass. A gallery wallpaper sits under the glass. |
+| **Themes** | True black - AMOLED, light mode, mid blue glass, graphite, terminal and paper. A gallery wallpaper sits under the glass. |
+| **Reset IP** | Shield Tunnel, Proxy and Local lanes, visible outbound address, reset count, auto refresh from 1 to 1440 minutes. |
 | **Backup and updates** | One file carries chats, sign-ins, memory, skills, projects and settings. The in-app updater checks Releases and installs over the top. |
 | **Device pairing** | Point the app at an engine on a computer by QR code, a `shelby://connect` link, or a typed address and password. |
 
@@ -65,25 +105,25 @@ larger screen and keyboard are wanted.
 
 | Artifact | Size | SHA-256 |
 | --- | --- | --- |
-| [`Shelby-Vibecode-1.6.apk`](https://github.com/Shelby746/shelby-vibecode-android/releases/download/v1.6/Shelby-Vibecode-1.6.apk) | 5.7 MB | `40d4fe58e68021d8a1621e061749a823370273ca1cacc8cff00a13f2a17b31c2` |
-| [`connect-qr.sh`](https://github.com/Shelby746/shelby-vibecode-android/releases/download/v1.6/connect-qr.sh) | 3.8 KB | `6e8f7ea33cf0a8797273d5c64c0cd363af385672eeb5044e7fc79eedc0a24840` |
+| [`Shelby-Vibecode-2.6-release.apk`](https://github.com/Shelby746/shelby-vibecode-android/releases/download/v2.6/Shelby-Vibecode-2.6-release.apk) | 13.2 MB | `316216da41ad227c4091657d109ea9661678f6ca2f06411f22408266f3422889` |
 
-The [v1.6 release](https://github.com/Shelby746/shelby-vibecode-android/releases/tag/v1.6)
-lists both files plus `Shelby-Vibecode-1.6.apk.sha256`.
+The [v2.6 release](https://github.com/Shelby746/shelby-vibecode-android/releases/tag/v2.6)
+carries the signed APK and its changelog.
 
-`connect-qr.sh` is the optional desktop helper described under
-[Pair a computer](#pair-a-computer). The app works without it.
+`connect-qr.sh`, the optional desktop helper, is unchanged from
+[v1.6](https://github.com/Shelby746/shelby-vibecode-android/releases/tag/v1.6). The app
+works without it.
 
 ### Verify a download
 
 ```powershell
-Get-FileHash .\Shelby-Vibecode-1.6.apk -Algorithm SHA256
+Get-FileHash .\Shelby-Vibecode-2.6-release.apk -Algorithm SHA256
 ```
 
 On Linux or macOS:
 
 ```bash
-sha256sum Shelby-Vibecode-1.6.apk
+sha256sum Shelby-Vibecode-2.6-release.apk
 ```
 
 The release APK is signed with the Shelby Vibecode key (SHA-256 certificate
@@ -92,12 +132,11 @@ rejects an update signed with a different key.
 
 ## Install
 
-1. Download `Shelby-Vibecode-1.6.apk` on the phone.
+1. Download `Shelby-Vibecode-2.6-release.apk` on the phone.
 2. Open it and allow installs from the browser or file manager when Android asks.
-3. Launch **Shelby Vibecode** and keep the app in the foreground. The first run
-   downloads the Linux userland and the local engine; use Wi-Fi and leave it
-   running until setup finishes.
-4. Open **Settings → Intelligence → Model**, connect a provider or choose a free
+3. Launch **Shelby Vibecode**. It installs over an earlier build with the same
+   package and signing key, so chats, sign-ins and projects stay.
+4. Open **Settings -> Intelligence -> Model**, connect a provider or choose a free
    model, then start a chat from the home composer.
 
 Updates install over the top from inside the app, or by installing a newer APK
@@ -112,7 +151,7 @@ from Releases. Both paths keep app data.
 | Requirement | Notes |
 | --- | --- |
 | Host phone | Android 8.0 or newer, `arm64-v8a` CPU |
-| Storage | About 6 MB for the APK and roughly 2 GB free after the first launch |
+| Storage | 13.2 MB for the APK and roughly 2 GB free after the first launch |
 | Network | Wi-Fi or mobile data for the first-run setup and for model requests |
 | Provider | A free model, the hosted account, or an API key for a compatible provider |
 | Desktop pairing | Optional. The computer runs the same engine and is reachable on the same network |
@@ -136,11 +175,11 @@ not start on `armeabi-v7a`.
 ## Pair a computer
 
 The helper starts an engine on the computer with a fresh password and prints a
-QR code. On the phone: **Code → Add device → Scan QR code**, or open the
+QR code. On the phone: **Code -> Add device -> Scan QR code**, or open the
 `shelby://connect` link it prints.
 
 ```bash
-curl -fsSL https://github.com/Shelby746/shelby-vibecode-android/releases/latest/download/connect-qr.sh | sh
+curl -fsSL https://github.com/Shelby746/shelby-vibecode-android/releases/download/v1.6/connect-qr.sh | sh
 PORT=4500 NAME=Laptop sh connect-qr.sh
 ```
 
@@ -152,7 +191,7 @@ The phone and the computer must be on the same network. Stop with `Ctrl+C`.
 | --- | --- |
 | `README.md` | This document |
 | `LICENSE` | MIT license |
-| `docs/screenshots/shelby-vibecode.png` | Home composer and About screen, side by side |
+| `docs/screenshots/shelby-vibecode-2.6.png` | Home composer and About screen, side by side |
 | `connect-qr.sh` | Desktop helper for QR pairing |
 
 This repository distributes the signed APK and its documentation. It does not
@@ -161,7 +200,7 @@ contain the Android source, the signing key or build mappings.
 ## Community
 
 <p align="center">
-  <a href="https://t.me/flashzingtoolx"><strong>Join the Telegram community →</strong></a>
+  <a href="https://t.me/flashzingtoolx"><strong>Join the Telegram community -></strong></a>
 </p>
 
 Release notes, builds and support live in **[t.me/flashzingtoolx](https://t.me/flashzingtoolx)**.
@@ -169,23 +208,24 @@ The full source unlocks for everyone at **800 members**.
 
 ## Verification
 
-This build was checked on a physical arm64 phone (Android 17, 1080 × 2362):
+Build 2.6 (260) was checked on a physical arm64 phone (Android 17, 1080 x 2362):
 
-- Signed release APK installs over the previous build, launches, and keeps its data.
-- Home, composer, dock, Code, Projects, Tips, Settings, Settings search and About
-  were exercised on device.
-- The About links, Telegram row and update check resolve to the live repository.
-- `shelby://connect` opens the connect prompt; an unreachable host reports the
-  timeout inside the dialog.
-- **Code → Add device → Scan QR** opens the camera scanner without a crash.
-- The release APK is signed and verified before upload.
+- `adb install -r` printed `Success` over the previous build; app data kept,
+  `dumpsys package` reports `versionName=2.6`, `versionCode=260`.
+- The release package launches, no entries in the crash buffer.
+- Home top bar: history, wordmark at 16 sp, search, Reset IP, browser, Settings on
+  one centre line at 360 dp.
+- Code page, Projects, Tips, Scheduled, Recents, Artifacts, Connectors and
+  Providers all use the Settings spacing rhythm.
+- `aapt dump badging`: package `com.shelby.vcode`, label "Shelby Vibecode" in every
+  locale.
+- The APK is signed and verified before upload.
 
 ### Limits
 
 - Release protection is R8 full mode with class repackaging and source-file
-  renaming. That is obfuscation, not encryption.
-- A live camera QR decode still needs a second screen or a printed code; the
-  scanner UI and the link handler are covered.
+  renaming. That is obfuscation, not encryption. An installed APK is always
+  readable by the Android runtime.
 - The in-app update check reads public release metadata; hosting rate limits can
   delay a check.
 - The first run needs a stable connection. A dropped download leaves setup
@@ -214,8 +254,8 @@ that both devices are on the same network.
 ### An update will not install
 
 Updates must be signed with the same key as the installed build. If Android
-refuses the APK, uninstall the old build first — that removes app data, so take a
-backup from **Settings → Intelligence → Local engine → Backup & move**.
+refuses the APK, uninstall the old build first - that removes app data, so take a
+backup from **Settings -> Intelligence -> Local engine -> Backup & move**.
 
 ### The scanner does not read the code
 
@@ -258,7 +298,7 @@ from Releases.
 
 Free models, the built-in hosted account, device sign-in for supported providers,
 or your own API key for any compatible provider. The picker sits in the composer
-and in **Settings → Intelligence → Model**.
+and in **Settings -> Intelligence -> Model**.
 </details>
 
 <details>
@@ -271,22 +311,14 @@ provider you configure, so answers need that provider to be reachable.
 <details>
 <summary>Can I move to a new phone?</summary>
 
-Yes. **Settings → Intelligence → Local engine → Backup & move** writes one archive
+Yes. **Settings -> Intelligence -> Local engine -> Backup & move** writes one archive
 with chats, sign-ins, memory, skills, projects and settings. Restore it on the new
 device after installing the same or a newer build.
 </details>
 
-## Related builds
-
-| Build | Platform | Where |
-| --- | --- | --- |
-| Shelby VIBECODER 02 | Windows x64 | [Desktop agent console](https://github.com/Shelby746/Shelby-VibeCode-21) |
-| Shelby Recovery Tool 2.0 | Android | [MediaTek servicing over USB OTG](https://github.com/Shelby746/shelby-recovery-tool-android) |
-| Shelby Recovery Tool 2.2 | Windows x64 | [Python and PySide6 desktop application](https://github.com/Shelby746/Shelby_Recovery_Tool_V2.2_Source) |
-
 ## License
 
-MIT — see [LICENSE](LICENSE). Copyright (c) 2026 Shelby.
+MIT - see [LICENSE](LICENSE). Copyright (c) 2026 Shelby.
 
 Bundled open-source components keep their own licenses. The local engine is
 downloaded on first launch under its own terms.
