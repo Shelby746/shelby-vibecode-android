@@ -63,11 +63,26 @@ rebuilt on it.
 History · **Shelby Vibecode V2.6** · search · Reset IP · browser · Settings as one
 centred cluster. No dead band after the wordmark, nothing clips at 360 dp.
 
-**Reset IP Limit, rebuilt.**
-Shield Tunnel, Proxy and Local lanes with their exact status lines, Reset Count,
-Reset Connected, auto refresh from 1 to 1440 minutes plus 15 / 30 / 60 presets,
-direct proxy and IPv6 route. No rotation history - the panel shows the address in
-use right now.
+**Reset IP Limit, rebuilt - every lane and every option.**
+The panel opens on **Reset IP Limit** with a live card: **VISIBLE IP**, **REGION**, **BRIDGE**,
+**SESSION** and the current status line.
+
+- **Reset Count** - how many addresses this session has changed.
+- **Reset Connected** - one switch that engages the tunnel, with the live status under it.
+- **Auto refresh IP** - Off, every **15**, **30** or **60** minutes, or a custom interval from
+  **1 to 1440** minutes.
+- **Path mode** - **Shield Tunnel** (the bundled MASQUE tunnel on the phone), **Proxy** (an HTTP or
+  SOCKS proxy you provide), or **Local** (the phone's own connection).
+- **Proxy address** - `http://host:port` or `socks5://host:port`.
+- **IPv6 route** - also asks the tunnel for an IPv6 gateway.
+- **Direct proxy** - bootstraps the tunnel without an inherited proxy.
+- **Block when disconnected** - calls stop instead of falling back to the bare network.
+- **Refresh address** - asks the tunnel for a new outbound address on demand.
+
+There is **no rotation history**: the panel only ever shows the address in use right now. The old
+WARP-style wording is gone; **IPv6 route** and **Direct proxy** describe what the tunnel actually
+does. Every control lives in Settings, and the home top bar keeps a shield door into the same
+panel.
 
 **Smaller changes**
 - Prompt library removed everywhere.
@@ -97,7 +112,7 @@ use right now.
 | **Browser** | Links open in an in-app browser with history, find-in-page, reload and a deep-search action. Minimize keeps the page and scroll position alive. |
 | **Phone tools** | Optional bridge for notifications, reminders, clipboard, camera, file save and share. Every tool can be switched off. |
 | **Themes** | True black - AMOLED, light mode, mid blue glass, graphite, terminal and paper. A gallery wallpaper sits under the glass. |
-| **Reset IP** | Shield Tunnel, Proxy and Local lanes, visible outbound address, reset count, auto refresh from 1 to 1440 minutes. |
+| **Reset IP** | Shield Tunnel, Proxy and Local lanes, VISIBLE IP / REGION / BRIDGE / SESSION, Reset Count, Reset Connected, Auto refresh 1-1440 minutes (15/30/60 presets), proxy address, IPv6 route, direct proxy, block when disconnected, manual Refresh address. No rotation history. |
 | **Backup and updates** | One file carries chats, sign-ins, memory, skills, projects and settings. The in-app updater checks Releases and installs over the top. |
 | **Device pairing** | Point the app at an engine on a computer by QR code, a `shelby://connect` link, or a typed address and password. |
 
