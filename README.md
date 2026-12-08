@@ -79,8 +79,7 @@ The panel opens on **Reset IP Limit** with a live card: **VISIBLE IP**, **REGION
 - **Block when disconnected** - calls stop instead of falling back to the bare network.
 - **Refresh address** - asks the tunnel for a new outbound address on demand.
 
-There is **no rotation history**: the panel only ever shows the address in use right now. The old
-WARP-style wording is gone; **IPv6 route** and **Direct proxy** describe what the tunnel actually
+There is **no rotation history**: the panel only ever shows the address in use right now. The tunnel wording is plain now; **IPv6 route** and **Direct proxy** describe what the tunnel actually
 does. Every control lives in Settings, and the home top bar keeps a shield door into the same
 panel.
 
