@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/screenshots/shelby-vibecode-2.6.png" alt="Shelby Vibecode 2.6: home composer on the left, About screen on the right" width="720" />
+  <img src="docs/screenshots/shelby-vibecode-2.6.png" alt="Shelby Vibecode: home composer on the left, About screen on the right" width="720" />
 </p>
 
 <h1 align="center">Shelby Vibecode - Android</h1>
@@ -12,13 +12,13 @@
 <p align="center">
   <img src="https://img.shields.io/badge/platform-Android%208.0%2B-3DDC84?style=flat-square" alt="Android 8.0+" />
   <img src="https://img.shields.io/badge/arch-arm64-555?style=flat-square" alt="arm64" />
-  <img src="https://img.shields.io/badge/version-2.6%20build%20260-0A84FF?style=flat-square" alt="Version 2.6 build 260" />
+  <img src="https://img.shields.io/badge/version-3.6%20build%20360-0A84FF?style=flat-square" alt="Version 3.6 build 360" />
   <img src="https://img.shields.io/badge/license-MIT-2ea44f?style=flat-square" alt="MIT license" />
 </p>
 
 <p align="center">
   <a href="../../releases">Releases</a> &nbsp;&bull;&nbsp;
-  <a href="#whats-new-in-26">What's new</a> &nbsp;&bull;&nbsp;
+  <a href="#whats-new-in-36">What's new</a> &nbsp;&bull;&nbsp;
   <a href="#features">Features</a> &nbsp;&bull;&nbsp;
   <a href="#download">Download</a> &nbsp;&bull;&nbsp;
   <a href="#install">Install</a> &nbsp;&bull;&nbsp;
@@ -45,57 +45,62 @@ larger screen and keyboard are wanted.
 > [Telegram](https://t.me/flashzingtoolx). Until then this repository carries the
 > signed APK, a screenshot and the documentation only.
 
-## What's new in 2.6
+## What's new in 3.6
 
-**The model list stops at the sheet edge.**
-**More models** now opens in a fully expanded sheet, the list takes every remaining
-pixel and ends exactly on the sheet edge. No half-cut row, no black band under the
-list, nothing left on screen until Back. Rows no longer draw under the system
-navigation bar: the sheet pads the bar and the keyboard itself.
+**GitHub Copilot sign-in fixed.**
+Connecting GitHub Copilot no longer stops on HTTP 500 ("OAuth method not found").
+The connect sheet reads the provider's sign-in methods from the local engine,
+fills only the active form fields (deployment type, enterprise URL when needed)
+and starts the device-code flow with the method ID the server actually exposes.
+The sheet polls until sign-in completes.
 
-**Every page follows one spacing rhythm.**
-Settings is the reference: uppercase section labels 6 dp under the top bar, one
-glass group per section, uniform 58 dp rows, consistent bottom clearance.
-Connectors, Providers, Recents, Code, Projects, Tips, Scheduled and Artifacts were
-rebuilt on it.
+**Project folder moved into the + sheet.**
+The composer no longer carries a folder chip. **+ -> Project folder** opens the
+folder picker with every known workspace, the session count per folder, the
+current folder marked, and **New project folder**. Picking another folder for an
+open chat moves that session on the engine to the new directory; a rejected move
+shows the error instead of failing silently.
 
-**Top bar, centred.**
-History · **Shelby Vibecode V2.6** · search · Reset IP · browser · Settings as one
-centred cluster. No dead band after the wordmark, nothing clips at 360 dp.
+**ShellDeck mini terminal in every chat.**
+A compact **SHELLDECK mini** bar sits just above the composer. It shows the latest
+history line and offers **erase**, **clear** and **open**; tapping the label
+expands the embedded console with **back**. History stays on disk, is shared with
+the ShellDeck screen and is never erased automatically.
 
-**Reset IP Limit, rebuilt - every lane and every option.**
-The panel opens on **Reset IP Limit** with a live card: **VISIBLE IP**, **REGION**, **BRIDGE**,
-**SESSION** and the current status line.
+**Unrestricted mode up to 10,000 lines.**
+The unrestricted-mode prompt editor is fullscreen, shows a live line counter and
+accepts up to 10,000 lines.
 
-- **Reset Count** - how many addresses this session has changed.
-- **Reset Connected** - one switch that engages the tunnel, with the live status under it.
-- **Auto refresh IP** - Off, every **15**, **30** or **60** minutes, or a custom interval from
-  **1 to 1440** minutes.
-- **Path mode** - **Shield Tunnel** (the bundled MASQUE tunnel on the phone), **Proxy** (an HTTP or
-  SOCKS proxy you provide), or **Local** (the phone's own connection).
-- **Proxy address** - `http://host:port` or `socks5://host:port`.
-- **IPv6 route** - also asks the tunnel for an IPv6 gateway.
-- **Direct proxy** - bootstraps the tunnel without an inherited proxy.
-- **Block when disconnected** - calls stop instead of falling back to the bare network.
-- **Refresh address** - asks the tunnel for a new outbound address on demand.
+**Classic background by default, glass on request.**
+V3.6 opens on the V2.6 background with transparent panels. The optional
+liquid-glass look (backdrop blur, dim and a motion toggle) is enabled in Settings
+and stays off unless chosen. All builds keep the original V2.6 logo artwork.
 
-There is **no rotation history**: the panel only ever shows the address in use right now. The tunnel wording is plain now; **IPv6 route** and **Direct proxy** describe what the tunnel actually
-does. Every control lives in Settings, and the home top bar keeps a shield door into the same
-panel.
+**Notifications: important only.**
+Only finished background runs, failed runs, usage limits and generated files are
+sent. A shared options sheet in the notification panel and on the Notifications
+screen controls what is sent.
 
 **Smaller changes**
-- Prompt library removed everywhere.
-- Agent picker removed: Mode is Plan or Build only.
-- Permissions: **Allow all tools** sticks after reopening the screen.
-- Notification shade cards rebuilt: dark card with accent rule, live step, session
-  and progress; a check card and a tone when a run finishes.
-- Four new wallpapers and a grid picker; the wallpaper applies without leaving
-  Settings.
-- 53 bundled skills in glass cards.
-- 40 interface languages, including right-to-left Arabic and Urdu.
-- Guard popup, final-only answers, token bar in Settings only, liquid glass toggle,
-  six themes.
-- Update check: once a day, app-only, from this repository's releases.
+- Composer: microphone moved slightly right, send moved up; the + sheet holds
+  Camera, Photos, Files and the session rows (Project folder, Permission, Mode).
+- Home dock raised; the top bar always shows **Shelby VibeCode V3.6**.
+- Duplicate background-run notification removed when the live activity card is
+  already showing the run.
+- Update check: once a day at start, app-only, from this repository's releases.
+
+### Version history
+
+- **v1.6** — First public Android release: local Linux userland, agent chat,
+  Build mode, Skills, Memory, scheduled tasks, in-app browser and backups.
+- **v2.6** — Model sheet stops at the sheet edge, unified Settings spacing
+  rhythm, centred top bar, rebuilt Reset IP Limit panel, notification shade
+  cards, four new wallpapers, 53 bundled skills, 40 interface languages, six
+  themes, daily update check.
+- **v3.6** — GitHub Copilot sign-in fix, project folder in the + sheet,
+  ShellDeck mini terminal in chats, 10,000-line unrestricted prompt, classic
+  default background with optional glass theme, notification options,
+  important-only notices, composer polish.
 
 ## Features
 
@@ -103,26 +108,31 @@ panel.
 | --- | --- |
 | **Agent chat** | Plain conversation and project sessions in one interface. Agent work collapses into a summary line that opens into steps, commands, live output, diffs and thoughts. |
 | **Build and changes** | Build mode runs tools and edits files. **Changes** lists every touched file with keep or undo per file. |
-| **Projects** | Long-running work with its own sessions, directory and files. |
+| **Projects** | Long-running work with its own sessions, directory and files. The project folder picker lives in the composer's + sheet. |
 | **Skills** | Regular `SKILL.md` folders. Import from another assistant, paste instructions, or ask Shelby to write one. Type `/` in a chat to use one. |
 | **Memory** | Durable facts stored as Markdown files you can read and edit. |
 | **Scheduled tasks** | Work on a timer, with results waiting in the app. |
 | **Search** | Home search filters sessions, messages and memory. Settings search filters the settings page itself. |
 | **Browser** | Links open in an in-app browser with history, find-in-page, reload and a deep-search action. Minimize keeps the page and scroll position alive. |
+| **ShellDeck terminal** | Full ShellDeck screen from the drawer and dock, plus a persistent mini bar above the composer in every chat with the latest line preview, erase, clear, open and back. History stays on disk until erased manually. |
+| **Providers and GitHub Copilot** | Free models, API keys and provider sign-in methods read from the engine; GitHub Copilot device-code sign-in with deployment type selection and automatic polling. |
+| **Notifications** | Important-only: finished background runs, failed runs, usage limits and generated files, with shared options in the notification panel and Notifications screen. |
 | **Phone tools** | Optional bridge for notifications, reminders, clipboard, camera, file save and share. Every tool can be switched off. |
-| **Themes** | True black - AMOLED, light mode, mid blue glass, graphite, terminal and paper. A gallery wallpaper sits under the glass. |
+| **Themes** | Classic V2.6 background with transparent panels by default; optional liquid-glass look with backdrop blur, dim and motion toggle; six themes and wallpapers. |
 | **Reset IP** | Shield Tunnel, Proxy and Local lanes, VISIBLE IP / REGION / BRIDGE / SESSION, Reset Count, Reset Connected, Auto refresh 1-1440 minutes (15/30/60 presets), proxy address, IPv6 route, direct proxy, block when disconnected, manual Refresh address. No rotation history. |
-| **Backup and updates** | One file carries chats, sign-ins, memory, skills, projects and settings. The in-app updater checks Releases and installs over the top. |
+| **Backup and updates** | One file carries chats, sign-ins, memory, skills, projects and settings. The in-app updater checks Releases once a day and installs over the top. |
 | **Device pairing** | Point the app at an engine on a computer by QR code, a `shelby://connect` link, or a typed address and password. |
 
 ## Download
 
 | Artifact | Size | SHA-256 |
 | --- | --- | --- |
-| [`Shelby-Vibecode-2.6-release.apk`](https://github.com/Shelby746/shelby-vibecode-android/releases/download/v2.6/Shelby-Vibecode-2.6-release.apk) | 13.2 MB | `316216da41ad227c4091657d109ea9661678f6ca2f06411f22408266f3422889` |
+| [`Shelby-Vibecode-3.6-release.apk`](https://github.com/Shelby746/shelby-vibecode-android/releases/download/v3.6/Shelby-Vibecode-3.6-release.apk) | 13.4 MB | `d9cd47f3e076dc713a8f43a163da8676b89b2f165ae855ae27979941f8e5f690` |
 
-The [v2.6 release](https://github.com/Shelby746/shelby-vibecode-android/releases/tag/v2.6)
-carries the signed APK and its changelog.
+The [v3.6 release](https://github.com/Shelby746/shelby-vibecode-android/releases/tag/v3.6)
+carries the signed stable APK only and its changelog. Earlier releases:
+[v2.6](https://github.com/Shelby746/shelby-vibecode-android/releases/tag/v2.6) and
+[v1.6](https://github.com/Shelby746/shelby-vibecode-android/releases/tag/v1.6).
 
 `connect-qr.sh`, the optional desktop helper, is unchanged from
 [v1.6](https://github.com/Shelby746/shelby-vibecode-android/releases/tag/v1.6). The app
@@ -131,13 +141,13 @@ works without it.
 ### Verify a download
 
 ```powershell
-Get-FileHash .\Shelby-Vibecode-2.6-release.apk -Algorithm SHA256
+Get-FileHash .\Shelby-Vibecode-3.6-release.apk -Algorithm SHA256
 ```
 
 On Linux or macOS:
 
 ```bash
-sha256sum Shelby-Vibecode-2.6-release.apk
+sha256sum Shelby-Vibecode-3.6-release.apk
 ```
 
 The release APK is signed with the Shelby Vibecode key (SHA-256 certificate
@@ -146,15 +156,19 @@ rejects an update signed with a different key.
 
 ## Install
 
-1. Download `Shelby-Vibecode-2.6-release.apk` on the phone.
+1. Download `Shelby-Vibecode-3.6-release.apk` on the phone.
 2. Open it and allow installs from the browser or file manager when Android asks.
 3. Launch **Shelby Vibecode**. It installs over an earlier build with the same
-   package and signing key, so chats, sign-ins and projects stay.
-4. Open **Settings -> Intelligence -> Model**, connect a provider or choose a free
-   model, then start a chat from the home composer.
+   package and signing key (v1.6, v2.6 or an earlier 3.6 build), so chats,
+   sign-ins and projects stay.
+4. Open **Settings -> Intelligence -> Model**, connect a provider (including
+   GitHub Copilot) or choose a free model, then start a chat from the home
+   composer.
 
-Updates install over the top from inside the app, or by installing a newer APK
-from Releases. Both paths keep app data.
+Updates install over the top from inside the app: existing v1.6 and v2.6 installs
+see the v3.6 release on their next update check and show the update popup, then
+download the APK and hand it to the Android installer. Installing a newer APK from
+Releases by hand keeps app data too.
 
 > The app is distributed as an APK, not through Google Play, because `targetSdk
 > 28` is required to execute the local runtime from app storage. Android 8.0 or
@@ -165,7 +179,7 @@ from Releases. Both paths keep app data.
 | Requirement | Notes |
 | --- | --- |
 | Host phone | Android 8.0 or newer, `arm64-v8a` CPU |
-| Storage | 13.2 MB for the APK and roughly 2 GB free after the first launch |
+| Storage | 13.4 MB for the APK and roughly 2 GB free after the first launch |
 | Network | Wi-Fi or mobile data for the first-run setup and for model requests |
 | Provider | A free model, the hosted account, or an API key for a compatible provider |
 | Desktop pairing | Optional. The computer runs the same engine and is reachable on the same network |
@@ -179,7 +193,7 @@ not start on `armeabi-v7a`.
 | --- | --- |
 | `INTERNET` | Model providers, update checks, in-app browser |
 | `FOREGROUND_SERVICE` | Keeps the local engine alive while the app is in the background |
-| `POST_NOTIFICATIONS` | Engine status, scheduled results, approvals |
+| `POST_NOTIFICATIONS` | Finished background runs, failed runs, usage limits and generated files (only when notifications are enabled) |
 | `WAKE_LOCK` | Long builds and scheduled work |
 | `RECORD_AUDIO` | Voice input in the composer |
 | `REQUEST_INSTALL_PACKAGES` | In-app updates from Releases |
@@ -208,8 +222,9 @@ The phone and the computer must be on the same network. Stop with `Ctrl+C`.
 | `docs/screenshots/shelby-vibecode-2.6.png` | Home composer and About screen, side by side |
 | `connect-qr.sh` | Desktop helper for QR pairing |
 
-This repository distributes the signed APK and its documentation. It does not
-contain the Android source, the signing key or build mappings.
+This repository distributes the signed APK and its documentation. Releases carry
+the stable APK only; the Android source, the signing key and build mappings are
+not published here.
 
 ## Community
 
@@ -222,26 +237,44 @@ The full source unlocks for everyone at **800 members**.
 
 ## Verification
 
-Build 2.6 (260) was checked on a physical arm64 phone (Android 17, 1080 x 2362):
+Build 3.6 (360) was checked on a physical arm64 phone (Android 17, 1080 x 2362):
 
-- `adb install -r` printed `Success` over the previous build; app data kept,
-  `dumpsys package` reports `versionName=2.6`, `versionCode=260`.
-- The release package launches, no entries in the crash buffer.
-- Home top bar: history, wordmark at 16 sp, search, Reset IP, browser, Settings on
-  one centre line at 360 dp.
-- Code page, Projects, Tips, Scheduled, Recents, Artifacts, Connectors and
-  Providers all use the Settings spacing rhythm.
-- `aapt dump badging`: package `com.shelby.vcode`, label "Shelby Vibecode" in every
-  locale.
-- The APK is signed and verified before upload.
+- Unit tests: 107 tests, 0 failures, 0 errors, 0 skipped.
+- `adb install -r` printed `Success` over v2.6; app data kept, `dumpsys package`
+  reports `versionName=3.6`, `versionCode=360`. The release package launches with
+  0 crash-buffer entries.
+- Home: V2.6 background with transparent panels, top bar `Shelby VibeCode V3.6`,
+  raised dock, no folder chip on the composer bar.
+- + sheet: attachment row (Camera, Photos, Files) and SESSION rows (Project
+  folder, Permission, Mode). Project folder opens the picker inside the sheet;
+  picking another folder moved the open session on the engine (`GET /api/session`
+  returned the new directory) and the sheet label updated.
+- ShellDeck: the mini bar sits above the composer by default, expands to the
+  embedded console, collapses with `back`; `echo` ran and returned `exit 0`; the
+  preview survived navigation to Home, Timeline, Trail and back to the chat.
+- GitHub Copilot: the connect sheet lists the provider's sign-in methods and the
+  device-code request answers HTTP 200 with a user code and verification URL
+  (full sign-in needs the user to enter the code on GitHub).
+- Release asset: 14,023,776 bytes, SHA-256
+  `d9cd47f3e076dc713a8f43a163da8676b89b2f165ae855ae27979941f8e5f690`, signed with
+  the same certificate as v2.6.
+- In-app updater: the live release list selects `v3.6`; both the v1.6 and v2.6
+  APKs carry the same updater endpoint (`releases?per_page=10`, `tag_name`,
+  `browser_download_url`). Comparing `v3.6` against `1.6` and `2.6` yields an
+  available update; `3.6` is up to date. The downloaded release asset SHA-256
+  matches the GitHub digest.
 
 ### Limits
 
 - Release protection is R8 full mode with class repackaging and source-file
   renaming. That is obfuscation, not encryption. An installed APK is always
   readable by the Android runtime.
+- Real model runs, key-backed provider tests and a full end-to-end GitHub Copilot
+  sign-in need real credentials and a browser confirmation; they were not
+  automated here.
 - The in-app update check reads public release metadata; hosting rate limits can
-  delay a check.
+  delay a check. The automatic check runs once a day at start when enabled;
+  **Check for updates** in About checks immediately.
 - The first run needs a stable connection. A dropped download leaves setup
   incomplete until it is retried.
 
@@ -310,9 +343,9 @@ from Releases.
 <details>
 <summary>Which models can I use?</summary>
 
-Free models, the built-in hosted account, device sign-in for supported providers,
-or your own API key for any compatible provider. The picker sits in the composer
-and in **Settings -> Intelligence -> Model**.
+Free models, the built-in hosted account, device sign-in for supported providers
+(including GitHub Copilot), or your own API key for any compatible provider. The
+picker sits in the composer and in **Settings -> Intelligence -> Model**.
 </details>
 
 <details>
@@ -340,8 +373,8 @@ downloaded on first launch under its own terms.
 ---
 
 <p align="center">
-  <sub>Android · arm64 · local-first AI coding · developed by Shelby</sub><br />
-  <a href="https://github.com/Shelby746/shelby-vibecode-android">Repository</a> &nbsp;·&nbsp;
-  <a href="https://github.com/Shelby746/shelby-vibecode-android/releases">Releases</a> &nbsp;·&nbsp;
+  <sub>Android &middot; arm64 &middot; local-first AI coding &middot; developed by Shelby</sub><br />
+  <a href="https://github.com/Shelby746/shelby-vibecode-android">Repository</a> &nbsp;&middot;&nbsp;
+  <a href="https://github.com/Shelby746/shelby-vibecode-android/releases">Releases</a> &nbsp;&middot;&nbsp;
   <a href="https://t.me/flashzingtoolx">Telegram</a>
 </p>
