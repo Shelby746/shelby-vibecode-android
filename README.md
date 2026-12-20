@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/screenshots/shelby-vibecode-4.6.png" alt="Shelby VibeCode V4.6: home screen on the left, About and update screen on the right" width="720" />
+</p>
+
 <h1 align="center">Shelby VibeCode — Android</h1>
 
 <p align="center">
