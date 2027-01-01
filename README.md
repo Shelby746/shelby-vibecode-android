@@ -1,12 +1,12 @@
-<h1 align="center">Shelby VibeCode for Android</h1>
+<h1 align="center">Shelby VibeCode — Android</h1>
 
 <p align="center">
-  An AI coding agent that runs a complete Linux coding environment directly on your phone.<br />
-  No desktop, root access or separate terminal app is required.
+  An AI-powered coding agent that runs a complete Linux development environment directly on your Android phone. Code, build, execute, debug, and manage projects with powerful AI assistance — all from one application. No desktop, no root access, and no separate terminal app required.<br />
+  Your entire development workspace, right in your pocket.
 </p>
 
 <p align="center">
-  <strong>Version 6.6</strong> · Android 8.0+ · arm64 · MIT License
+  <strong>Version 6.6</strong> · Android 8.0+ · arm64 · MIT license
 </p>
 
 <p align="center">
@@ -150,10 +150,7 @@ The local runtime executes from app storage, which requires targetSdk 28. The ap
 
 ## Community
 
-<p align="center">
-  <a href="https://t.me/flashzingtoolx"><strong>Join the Telegram community →</strong></a><br />
-  Release notes, builds and support
-</p>
+Join the [Telegram community](https://t.me/flashzingtoolx) for release notes, builds and support.
 
 ## License
 
